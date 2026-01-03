@@ -1,0 +1,8 @@
+{
+  "name": "Inclusive Voting System",
+  "description": "A comprehensive framework for accessible and secure voting, featuring AI-guided assistance, multi-modal interaction, and high-contrast customizable interfaces.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
